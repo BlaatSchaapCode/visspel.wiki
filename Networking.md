@@ -1,7 +1,7 @@
 # Networking model
 * We use TCP for all data.
 * Each game has a single server, with a number of clients connected to it.
-* We'll use custom networking structs. All serialisation is unittested using `void operator==(...) = default;`.
+* We'll use custom networking structs. All serialisation is unittested using `auto operator==(...) = default;`.
 * There will be no compatibility between different game versions.
 
 # Security model
