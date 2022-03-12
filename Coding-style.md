@@ -48,11 +48,6 @@ Some names are so common that they often have specific meaning:
 * UTF-8 using std::u8string and std::u8string_view.
 * Filesystem uses std::filesystem::path if possible
 
-# UX
+## UX
 * Game is in British and Dutch using some future determined localisation (gnu gettext ???). Log files are British only.
 * The game will be 2.5d.
-
-# Compilation requirements
-* Code should compile in the most modern stable gcc and clang.
-* Use -werror and -wall
-* Code should be formatted with clang-format
