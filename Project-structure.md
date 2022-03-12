@@ -1,3 +1,4 @@
+## Directories
 * `data/` This will be included in a different repo
   * `graphics/` All png graphics.
 * `src/` All non-unittest source
@@ -12,4 +13,7 @@
     * `renderer/` The thing that renders everything.
 * `test/` The unit tests. This follows the same directory structure as the `src/` part.
 
-NOTE: The folder structure is lower case.
+## Build system
+* We use GNU make
+* It must compile under linux.
+* All file names are lower case.
