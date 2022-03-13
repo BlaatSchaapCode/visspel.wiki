@@ -1,6 +1,5 @@
 we are considering the following libraries
-* SDL (Rendering)
+* SDL (Rendering, image loading, sound/music)
 * imgui (Gui library)
 * A unittest framework (Catch2?)
-* libpng (?)
 * Some json library.
