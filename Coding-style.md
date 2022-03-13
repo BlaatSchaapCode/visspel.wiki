@@ -25,7 +25,7 @@ Some people may not be aware of the stl. Here a few things to prefer:
 * There are many datastructures. The proper default datastructures are `std::vector<T>` for most data. If you need key-value data, consider `std::unordered_list<>`. Don't write custom data structures unless you have a very good reason.
 * Prefer `std::ranges` algorithms over the basic algorithms as it is less prone to errors. We don't yet use custom range views in this codebase but ranges
 * Prefer `std::span` over pointer and size.
-* Use `std::u8string_view` instead of `const std::u8string&` parameters.
+* Use `std::string_view` instead of `const std::string&` parameters.
 
 ## Naming conventions
 * class: `MyClass`
@@ -45,7 +45,7 @@ Some names are so common that they often have specific meaning:
 ## Design style
 * Procedural, OOP, etc, can work well together.
 * No inheritance unless necessary. 
-* UTF-8 using std::u8string and std::u8string_view.
+* UTF-8 using std::string and std::string_view.
 * Filesystem uses std::filesystem::path if possible
 
 ## UX
