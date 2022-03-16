@@ -49,4 +49,6 @@ This PKGBUILD can be modified to build under MSYS2. This is a TODO.
 Visual Studio can be downloaded from https://visualstudio.microsoft.com/downloads/
 * For a free version with IDE, Download [Visual Studio Community 2022](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false)
 * For a free version without IDE, Download [Build Tools for Visual Studio 2022](https://aka.ms/vs/17/release/vs_BuildTools.exe)
+
 These are web installers, that download the actual software during the installation process. To create an offline installer, follow these instructions https://docs.microsoft.com/en-us/visualstudio/install/create-an-offline-installation-of-visual-studio
+Please note, the "Community Edition" and "Build Tools" do not complement each other. If you install both, the compiler and its support files will be installed twice. One can use the compiler from the command line with the Community Edition as well.
