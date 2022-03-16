@@ -30,7 +30,12 @@ pacman -S --needed  mingw-w64-x86_64-SDL2  mingw-w64-x86_64-SDL2_gfx   mingw-w64
 
 #### Installing the cxxopts library
 ```
-pacman -S mingw-w64-x86_64-cxxopts
+pacman -S --needed  mingw-w64-x86_64-cxxopts
+```
+
+#### Installing the jsoncpp library
+```
+pacman -S --needed mingw-w64-x86_64-jsoncpp
 ```
 
 #### Building the IMGUI library
