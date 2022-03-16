@@ -51,4 +51,6 @@ Visual Studio can be downloaded from https://visualstudio.microsoft.com/download
 * For a free version without IDE, Download [Build Tools for Visual Studio 2022](https://aka.ms/vs/17/release/vs_BuildTools.exe)
 
 These are web installers, that download the actual software during the installation process. To create an offline installer, follow these instructions https://docs.microsoft.com/en-us/visualstudio/install/create-an-offline-installation-of-visual-studio
-Please note, the "Community Edition" and "Build Tools" do not complement each other. If you install both, the compiler and its support files will be installed twice. One can use the compiler from the command line with the Community Edition as well.
+Please note, the "Community Edition" and "Build Tools" do not complement each other. If you install both, the compiler and its support files will be installed twice. Such an installation will take up several gigabytes (~10).  One can use the compiler from the command line with the Community Edition as well. So the build tools are only recommended when the IDE is not being used at all. (eg. on a build server)
+
+Select Workload "Desktop development wiht C++" (?)
