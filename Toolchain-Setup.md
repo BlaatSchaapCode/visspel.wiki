@@ -54,3 +54,24 @@ These are web installers, that download the actual software during the installat
 Please note, the "Community Edition" and "Build Tools" do not complement each other. If you install both, the compiler and its support files will be installed twice. Such an installation will take up several gigabytes (~10).  One can use the compiler from the command line with the Community Edition as well. So the build tools are only recommended when the IDE is not being used at all. (eg. on a build server)
 
 Select Workload "Desktop development wiht C++" (?)
+
+
+# Linux Toolchain Setup
+
+## ArchLinux
+
+On ArchLinux, we assume `yaourt` has been installed as pacman/aur helper. Pacman will do `sudo pacman` if we are installing a package from the configured repositories, otherwise, it will build a package from the `AUR` repository. 
+The AUR repository, is the Arch User Repository, where users can supply PKGBUILD files to build additional packages. 
+Yaourt is provided by ArchLinbux France, instructions can be found at https://archlinux.fr/yaourt
+
+
+### Cross Compiling toolchain for MinGW
+
+```
+yaourt -S  mingw-w64-toolchain
+```
+
+
+```
+yaourt -S mingw-w64-sdl2
+```
